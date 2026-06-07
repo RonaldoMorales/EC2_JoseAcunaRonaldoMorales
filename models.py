@@ -60,14 +60,3 @@ class Batalla(SQLModel, table = True):
     ganador_id: Optional[int] = Field(default=None, foreign_key="entrenador.id")
 
     entrenadores: list["Entrenador"] = Relationship(back_populates="batallas", link_model=Participacion)
-
-
-
-
-
-
-
-
-
-
-
